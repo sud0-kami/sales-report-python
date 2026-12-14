@@ -18,6 +18,12 @@ A shop exports one CSV per day (`sales_2026-10-01.csv`, `sales_2026-10-02.csv`, 
 ## Requirements
 
 Python 3.10 or newer. There are no external packages, because it only uses the standard library.
+Check with:
+```bash
+python --version
+```
+
+If it isn't installed, download it from [python.org](https://www.python.org/downloads/).
 
 ## How to run
 
